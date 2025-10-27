@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "entropy-rag"
+version = "1.0.0"
+description = "Entropy-regulated retrieval-augmented reasoning system inspired by diffusion physics."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "Apache-2.0"}
+authors = [{name = "Steven Reid", email = "sreid1118@gmail.com"}]
+dependencies = [
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "nltk",
+    "transformers",
+    "torch",
+    "sentence-transformers"
+]
+
+[project.urls]
+Homepage = "https://github.com/rrg314/entropy-rag"
+Issues = "https://github.com/rrg314/entropy-rag/issues"
